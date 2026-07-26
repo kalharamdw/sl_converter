@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "160522037088",
+    "firebase_url": "https://sl-converter-default-rtdb.firebaseio.com",
+    "project_id": "sl-converter",
+    "storage_bucket": "sl-converter.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:160522037088:android:cbf44b258b6b70e7c46005",
+        "android_client_info": {
+          "package_name": "com.example.sl_converter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBislZaC9beXnTPBJJE1ZMlfau9N2yoqrs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
